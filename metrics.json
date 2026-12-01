@@ -1,0 +1,32 @@
+{
+  "selected_model": "XGBoost",
+  "test_metrics_before_refit": {
+    "accuracy": 0.7821,
+    "precision": 0.7586,
+    "recall": 0.6377,
+    "f1": 0.6929,
+    "roc_auc": 0.8333
+  },
+  "cv_results": {
+    "accuracy": {
+      "Logistic Regression": 0.8259,
+      "Random Forest": 0.8245,
+      "XGBoost": 0.8329
+    },
+    "f1": {
+      "Logistic Regression": 0.7714,
+      "Random Forest": 0.7606,
+      "XGBoost": 0.7708
+    },
+    "roc_auc": {
+      "Logistic Regression": 0.8712,
+      "Random Forest": 0.8871,
+      "XGBoost": 0.8949
+    },
+    "acc_std": {
+      "Logistic Regression": 0.0278,
+      "Random Forest": 0.0209,
+      "XGBoost": 0.0153
+    }
+  }
+}
